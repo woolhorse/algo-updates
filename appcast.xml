@@ -4,9 +4,20 @@
         <title>Algo</title>
         <item>
             <title>1.1</title>
+            <pubDate>Mon, 07 Dec 2026 22:30:07 -0800</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/woolhorse/algo-updates/releases/download/v1.1/Algo-build2.zip" length="5480959" type="application/octet-stream" sparkle:edSignature="irIOY4J1ZfMe676KCC/0GeJKCVRTxUDYE0KhE8IyodzSHAPH2SRRYbFMedvtbm8Y858izMfYfXnZZCAWbh/7Bw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://github.com/woolhorse/algo-updates/releases/download/v1.1/Algo2-1.delta" sparkle:deltaFrom="1" length="12030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="RVliKssi6ccLP+zR9WbU4qejB+aVuPKBRVl2vDJzgv5k5beRY+ZT8l2Y5Oqkr5PpiKIlya/GusxKBwKH+9W0CA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>1.1</title>
             <pubDate>Mon, 07 Dec 2026 22:15:16 -0800</pubDate>
             <sparkle:version>1</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/woolhorse/algo-updates/releases/download/v1.1/Algo-1.0.zip" length="5476946" type="application/octet-stream" sparkle:edSignature="gaudiuHAB3YxCGdS30nvaPlnJpnOrScpLaaPQXI0R7BhGPi9iTjW9GkB1IZ3koCE/fSnJa2ummMtCkzeSGEmBA=="/>
         </item>
