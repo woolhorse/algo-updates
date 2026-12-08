@@ -1,0 +1,14 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Algo</title>
+        <item>
+            <title>1.1</title>
+            <pubDate>Mon, 07 Dec 2026 22:15:16 -0800</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.2</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/woolhorse/algo-updates/releases/download/v1.1/Algo-1.0.zip" length="5476946" type="application/octet-stream" sparkle:edSignature="gaudiuHAB3YxCGdS30nvaPlnJpnOrScpLaaPQXI0R7BhGPi9iTjW9GkB1IZ3koCE/fSnJa2ummMtCkzeSGEmBA=="/>
+        </item>
+    </channel>
+</rss>
